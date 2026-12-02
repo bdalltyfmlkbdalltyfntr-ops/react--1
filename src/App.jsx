@@ -1,4 +1,5 @@
-function App(){
-  return <h1 className="text-3*1 font-bold text-blue-500">Hello tailwind</h1>
+import AppRoutes from "./Routes/AppRoutes";
+
+export default function App() {
+  return <AppRoutes />;
 }
-export default App
